@@ -14,26 +14,28 @@
 ### Tournaments
 
 #### Edit
-	preparing
+preparing...
+
  #### Create
-	preparing
+preparing...
 
 ### Participants
 
 #### Register Teams/Adjudicators/Venues/Speakers/Institutions
 
 ##### Import from csv
-	preparing
+	preparing...
+
 ##### create manually
-	preparing
+	preparing...
 
 ### Rounds
 
 #### Setup Rounds
-	preparing
+	preparing...
 
 #### Edit a Round
-	preparing
+	preparing...
 
 ### Allocation
 
@@ -54,27 +56,32 @@ By clicking the cell, detailed information on the cell will be displayed.
 **You need to save the draw after revision.**
 
 ###### Options
-	preparing
+	preparing...
+
 ##### Adjust
 Manually adjust the allocation by drag & drop. **You need to save the draw after revision.**
+
 ##### Save or Update
 Save or Update the requested/adjusted Draw to the database.
 
 If you update the draw, the updated time will be displayed to participants on participant draw page.
 ##### Release
+
 Release the draw. By clicking the buttons, draws are released and become visible to participants. **You are recommended to release it after draw adjustment.**
 
 ##### Remove
-	preparing
+	preparing...
 
 ### Raw Results
 
 #### Remove(Unrecommended)
+
 #### Edit
 Edit tournament result. **When you edit the win pts(win=1, lose=0) of a team, you need to also modify the opponent's win pts.
+
 #### Summarize Results
 
 ##### Table
 ##### Slides
 ##### Graphs
-	preparing
+	preparing...
