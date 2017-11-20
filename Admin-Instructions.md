@@ -39,8 +39,21 @@
 
 #### Create Draw & Allocation
 
+The screen is divided into 2 parts.
+1. Draw & Allocation table.
+1. List of waiting participants not appearing in the above table.
+
+On bottom of the first part is the operation buttons.
+
 ##### Request
+Request the server to create Draw & Allocation.
+By hovering on the cell, other cells are colored. The legend is available on the bottom legend part.
+By clicking the cell, detailed information on the cell will be displayed.
+
+###### Options
+	preparing
 ##### Adjust
+Manually adjust the allocation by drag & drop.
 ##### Save
 ##### Modify
 ##### Release
