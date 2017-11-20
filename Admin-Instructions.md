@@ -3,13 +3,13 @@
 ## Operations
 
 ### Flow chart of utab tabbing
-1. participant registration
-1. Create allocation
-1. Check raw results
+1. [participant registration](#participants)
+1. Create allocation(#allocation)
+1. Check raw results(#rawresults)
 1. Create allocation for the next round.
 1. Check raw results in the next round.
 1. ...
-1. Get tournament summary when tournament finished.
+1. Get tournament summary when tournament finished.(#summarizeresults)
 
 ### Tournaments
 
