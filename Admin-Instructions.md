@@ -47,16 +47,23 @@ On bottom of the first part is the operation buttons.
 
 ##### Request
 Request the server to create Draw & Allocation.
+
 By hovering on the cell, other cells are colored. The legend is available on the bottom legend part.
+
 By clicking the cell, detailed information on the cell will be displayed.
+**You need to save the draw after revision.**
 
 ###### Options
 	preparing
 ##### Adjust
-Manually adjust the allocation by drag & drop.
-##### Save
-##### Modify
+Manually adjust the allocation by drag & drop. **You need to save the draw after revision.**
+##### Save or Update
+Save or Update the requested/adjusted Draw to the database.
+
+If you update the draw, the updated time will be displayed to participants on participant draw page.
 ##### Release
+Release the draw. By clicking the buttons, draws are released and become visible to participants. **You are recommended to release it after draw adjustment.**
+
 ##### Remove
 	preparing
 
