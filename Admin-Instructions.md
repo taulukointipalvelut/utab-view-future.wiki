@@ -13,6 +13,12 @@
 
 ### Tournaments
 
+#### Sign-in
+Sign-in as a tournament organizer.
+![tournaments](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/tournaments.png)
+![sign-in](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/adminLogin.png)
+![sign-in-written](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/adminLogin-written.png)
+
 #### Edit
 preparing...
 
