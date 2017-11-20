@@ -6,10 +6,10 @@
 1. participant registration
 1. Create allocation
 1. Check raw results
-1. Create allocation
-1. Check raw results
+1. Create allocation for the next round.
+1. Check raw results in the next round.
 1. ...
-1. Get tournament summary
+1. Get tournament summary when tournament finished.
 
 ### Tournaments
 
@@ -71,6 +71,7 @@ Release the draw. By clicking the buttons, draws are released and become visible
 
 #### Remove(Unrecommended)
 #### Edit
+Edit tournament result. **When you edit the win pts(win=1, lose=0) of a team, you need to also modify the opponent's win pts.
 #### Summarize Results
 
 ##### Table
