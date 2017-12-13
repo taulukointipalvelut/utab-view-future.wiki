@@ -56,7 +56,7 @@ On bottom of the first part is the operation buttons.
 
 ##### Request
 Request the server to create Draw & Allocation.
-
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-bottom.png)
 By hovering on the cell, other cells are colored. Color legend is available on the bottom legend part.
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-top.png)
 By clicking the cell, detailed information on the cell will be displayed.
@@ -71,24 +71,38 @@ Manually adjust the allocation by drag & drop. **You need to save the draw after
 ##### Save or Update
 Save or Update the requested/adjusted Draw to the database.
 
+![before-save](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-requested-bottom.png)
+![saved](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-requested-bottom-saved.png)
+
 If you update the draw, the updated time will be displayed to participants on participant draw page.
 ##### Release
 
 Release the draw. By clicking the buttons, draws are released and become visible to participants. **You are recommended to release it after draw adjustment.**
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-requested-bottom-visible.png)
 
 ##### Remove
 preparing...
 
 ### Raw Results
 
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/results-one-collected.png)
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/results-sort-by-target.png)
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/results-opened.png)
 #### Remove(Unrecommended)
+By clicking the cross button, you can remove the result.  
+** Make sure you remove both team results and speaker results sent from the same adjudicator **
 
 #### Edit
 Edit tournament result. **When you edit the win pts(win=1, lose=0) of a team, you need to also modify the opponent's win pts.
 
 #### Summarize Results
 
+Summarize results in specified rounds.
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/compileDialog.png)
 ##### Table
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/compiled-table-top.png)
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/compiled-table-bottom.png)
 ##### Slides
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/compiled-slides.png)
 ##### Graphs
 preparing...
