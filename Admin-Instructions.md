@@ -148,6 +148,8 @@ Summarize results in specified rounds. Unsent raw results are shown below the di
 Rankings are available in the table tab.
 
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/compiled-table-top.png)
+Click the Download button below to download the table.
+下の部分にはダウンロードボタンがあります.
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/compiled-table-bottom.png)
 ##### Slides
 Slideshows are available in the slide tab.
