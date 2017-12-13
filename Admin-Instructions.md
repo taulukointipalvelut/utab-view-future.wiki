@@ -14,16 +14,19 @@
 ### Tournaments
 
 #### Sign-in
-Sign-in as a tournament organizer.
+Click "Sign-in" to sign-in as a tournament organizer.
 ![tournaments](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/tournaments.png)
-Enter your name and password.
+Sign-in dialog.
 ![sign-in](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/adminLogin.png)
+Enter your name and password.
 ![sign-in-written](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/adminLogin-written.png)
 
 #### Edit
+
 preparing...
 
  #### Create
+
 preparing...
 
 ### Participants
@@ -53,12 +56,12 @@ The screen is divided into 2 parts.
 1. List of waiting participants not appearing in the above table.
 
 On bottom of the first part is the operation buttons.
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-top.png)
 
 ##### Request
 Request the server to create Draw & Allocation.
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-bottom.png)
 By hovering on the cell, other cells are colored. Color legend is available on the bottom legend part.
-![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-top.png)
 By clicking the cell, detailed information on the cell will be displayed.
 **You need to save the draw after revision.**
 
@@ -69,9 +72,9 @@ preparing...
 Manually adjust the allocation by drag & drop. **You need to save the draw after revision.**
 
 ##### Save or Update
-Save or Update the requested/adjusted Draw to the database.
-
+Click the floppy icon to save or Update the requested/adjusted Draw to the database.
 ![before-save](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-requested-bottom.png)
+Then,
 ![saved](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-requested-bottom-saved.png)
 
 If you update the draw, the updated time will be displayed to participants on participant draw page.
