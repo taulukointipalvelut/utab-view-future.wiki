@@ -3,22 +3,26 @@
 ## Operations
 
 ### Flow of utab tabbing
-1. [participant registration](#participants)
-1. [Create allocation](#allocation)
-1. [Check raw results](#raw-results)
-1. [Create allocation](#allocation)
-1. [Check raw results](#raw-results)
+1. [participant registration](#participants)参加者登録
+1. [Create allocation](#allocation)対戦表作成
+1. [Check raw results](#raw-results)送信された結果の確認
+1. [Create allocation](#allocation)対戦表作成
+1. [Check raw results](#raw-results)送信された結果の確認
 1. ...
-1. [Get tournament summary](#summarize-results)
+1. [Get tournament summary](#summarize-results)結果集計
 
 ### Tournaments
 
 #### Sign-in
 Click "Sign-in" to sign-in as a tournament organizer.
+
+右上の"Sign-in"ボタンをクリックします.
 ![tournaments](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/tournaments.png)
 Sign-in dialog.
+ログイン画面が出てきます.
 ![sign-in](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/adminLogin.png)
 Enter your name and password.
+名前とパスワードを入力してください.
 ![sign-in-written](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/adminLogin-written.png)
 
 #### Edit
@@ -54,25 +58,33 @@ preparing...
 The screen is divided into 2 parts.
 1. Draw & Allocation table.
 1. List of waiting participants not appearing in the above table.
+画面は2つの部分に分かれます.
+一つは対戦表編集部分. もう一つはチーム・ジャッジ・部屋のリストです.
 
 On bottom of the first part is the operation buttons.
+対戦表編集部分の下の方には操作パネルがあります.
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-top.png)
 
 ##### Request
 Request the server to create Draw & Allocation.
+対戦表をリクエストします.
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-bottom.png)
-By hovering on the cell, other cells are colored. Color legend is available on the bottom legend part.
-By clicking the cell, detailed information on the cell will be displayed.
-**You need to save the draw after revision.**
 
 ###### Options
 preparing...
 
 ##### Adjust
+By hovering on the cell, other cells are colored. Color legend is available on the bottom legend part.
+By clicking the cell, detailed information on the cell will be displayed.
+対戦表の各セル(チーム・ジャッジ・部屋)上をマウスホバーすると, 他のセルに色がつきます. 色の意味は右下に並べてあります.
+セルをクリックするとその詳細が出てきます.
+
 Manually adjust the allocation by drag & drop. **You need to save the draw after revision.**
+ドラッグ&ドロップで対戦表を編集できます. 編集後に保存するのをわすれずに.
 
 ##### Save or Update
 Click the floppy icon to save or Update the requested/adjusted Draw to the database.
+フロッピーアイコンをクリックすると
 ![before-save](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-requested-bottom.png)
 Then,
 ![saved](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-requested-bottom-saved.png)
