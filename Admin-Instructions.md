@@ -16,6 +16,7 @@
 #### Sign-in
 Sign-in as a tournament organizer.
 ![tournaments](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/tournaments.png)
+Enter your name and password.
 ![sign-in](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/adminLogin.png)
 ![sign-in-written](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/adminLogin-written.png)
 
@@ -56,8 +57,8 @@ On bottom of the first part is the operation buttons.
 ##### Request
 Request the server to create Draw & Allocation.
 
-By hovering on the cell, other cells are colored. The legend is available on the bottom legend part.
-
+By hovering on the cell, other cells are colored. Color legend is available on the bottom legend part.
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-top.png)
 By clicking the cell, detailed information on the cell will be displayed.
 **You need to save the draw after revision.**
 
