@@ -80,7 +80,7 @@ Then,
 If you update the draw, the updated time will be displayed to participants on participant draw page.
 ##### Release
 
-Release the draw. By clicking the buttons, draws are released and become visible to participants. **You are recommended to release it after draw adjustment.**
+Release the draw. By clicking the buttons with eye icons, draw/allocation is released and become visible to participants. **You are recommended to release it after draw adjustment.**
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-requested-bottom-visible.png)
 
 ##### Remove
@@ -88,8 +88,12 @@ preparing...
 
 ### Raw Results
 
+Results are grouped by its senders.
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/results-one-collected.png)
+You can group results by its target.
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/results-sort-by-target.png)
+
+Clicking the group, you see the details.
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/results-opened.png)
 #### Remove(Unrecommended)
 By clicking the cross button, you can remove the result.  
@@ -100,12 +104,14 @@ Edit tournament result. **When you edit the win pts(win=1, lose=0) of a team, yo
 
 #### Summarize Results
 
-Summarize results in specified rounds.
+Summarize results in specified rounds. Unsent raw results are shown below the dialog. 
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/compileDialog.png)
 ##### Table
+Rankings are available in the table tab.
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/compiled-table-top.png)
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/compiled-table-bottom.png)
 ##### Slides
+Slideshows are available in the slide tab.
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/compiled-slides.png)
 ##### Graphs
 preparing...
