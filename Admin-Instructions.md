@@ -6,8 +6,8 @@
 1. [participant registration](#participants)
 1. [Create allocation](#allocation)
 1. [Check raw results](#raw-results)
-1. Create allocation for the next round.
-1. Check raw results in the next round.
+1. [Create allocation](#allocation)
+1. [Check raw results](#raw-results)
 1. ...
 1. [Get tournament summary](#summarize-results)
 
