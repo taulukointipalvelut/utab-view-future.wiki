@@ -2,7 +2,7 @@
 
 ## Operations
 
-### Flow chart of utab tabbing
+### Flow of utab tabbing
 1. [participant registration](#participants)
 1. [Create allocation](#allocation)
 1. [Check raw results](#raw-results)
