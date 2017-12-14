@@ -31,7 +31,7 @@ Enter your name and password.
 ログイン後右上のギアアイコンをクリックしてください.
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/tournamentsAdminLoggedIn.png)
 
-トーナメントを選択します.
+トーナメントを選択するとそのトーナメント管理画面に移ります.
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/admintournaments.png)
 
 #### Edit
@@ -83,7 +83,7 @@ On bottom of the first part is the operation buttons.
 ##### Request
 Request the server to create Draw & Allocation.
 
-対戦表をリクエストします.
+対戦表をリクエストします.(基本的にデフォルト設定で大丈夫です)
 ![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-bottom.png)
 
 ###### Options
