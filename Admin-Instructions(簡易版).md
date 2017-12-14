@@ -74,11 +74,11 @@ The screen is divided into 2 parts.
 画面は2つの部分に分かれます.
 
 一つは対戦表編集部分. もう一つはチーム・ジャッジ・部屋のリストです.
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-top.png)
 
 On bottom of the first part is the operation buttons.
 
 対戦表編集部分の下の方には操作パネルがあります.
-![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/allocation-top.png)
 
 ##### Request
 Request the server to create Draw & Allocation.
