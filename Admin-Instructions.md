@@ -62,6 +62,9 @@ preparing...
 
 ### Allocation
 
+画面のAllocationボタンをクリックして対戦表管理画面に入ります.
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/admintournament.png)
+
 #### Create Draw & Allocation
 
 The screen is divided into 2 parts.
@@ -121,6 +124,9 @@ preparing...
 
 ### Raw Results
 
+画面のResultボタンをクリックして結果管理画面に入ります.
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/admintournament.png)
+
 Results are grouped by its senders.
 
 送信された結果の生データは送っていたジャッジごとにグループ化されます.
@@ -146,6 +152,10 @@ Edit tournament result. **When you edit the win pts(win=1, lose=0) of a team, yo
 トーナメント結果を編集します. あるチームの勝ち負けを編集した際には, その対戦相手の勝ち負けも変えてください.
 
 #### Summarize Results
+
+
+画面のCompile Resultsボタンをクリックして結果集計ダイアログを出します.
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/admintournament.png)
 
 Summarize results in specified rounds. Unsent raw results are shown below the dialog. 
 
