@@ -3,7 +3,8 @@
 ## Operations
 
 ### Flow of utab tabbing
-1. [participant registration](#participants) 参加者登録
+1. [Sign in](#sign-in) ログイン
+1. [Participant registration](#participants) 参加者登録
 1. [Create allocation](#allocation) 対戦表作成
 1. [Check raw results](#raw-results) 送信された結果の確認
 1. [Create allocation](#allocation) 対戦表作成
@@ -26,6 +27,12 @@ Enter your name and password.
 
 名前とパスワードを入力してください.
 ![sign-in-written](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/adminLogin-written.png)
+
+ログイン後右上のギアアイコンをクリックしてください.
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/tournamentsAdminLoggedIn.png)
+
+トーナメントを選択します.
+![](https://github.com/taulukointipalvelut/utab-view-future/blob/master/docs/screenshots/admintournaments.png)
 
 #### Edit
 
