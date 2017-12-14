@@ -5,10 +5,10 @@
 ### Flow of utab tabbing
 1. [Sign in](#sign-in) ログイン
 1. [Participant registration](#participants) 参加者登録
-1. [Create allocation](#allocation) 対戦表作成
-1. [Check raw results](#raw-results) 送信された結果の確認
-1. [Create allocation](#allocation) 対戦表作成
-1. [Check raw results](#raw-results) 送信された結果の確認
+1. [Create allocation](#allocation) R1対戦表作成
+1. [Check raw results](#raw-results) R1送信された結果の確認
+1. [Create allocation](#allocation) R2対戦表作成
+1. [Check raw results](#raw-results) R2送信された結果の確認
 1. ...
 1. [Get tournament summary](#summarize-results) 結果集計
 
